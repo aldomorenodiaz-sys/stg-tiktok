@@ -1,12 +1,3 @@
-2026-12-22 17:30 claro-gmail-deshacer
-2026-12-22 18:30 historia-base-60
-2026-12-22 19:30 claro-whatsapp-hd
-2026-12-22 20:30 historia-telar-jacquard
-2026-12-22 21:30 claro-encontrar-celular
-2026-12-23 10:30 historia-ada-lovelace
-2026-12-23 11:30 claro-correo-falso
-2026-12-23 12:30 historia-telegrafo-morse
-2026-12-23 13:30 claro-contrasena-segura
 2026-12-23 14:30 historia-titanic-radio
 2026-12-23 15:30 claro-reporte-bateria
 2026-12-23 16:30 historia-primera-foto
